@@ -1,3 +1,22 @@
+## Prerequisite
+
+To create a new theme you need to clone one of the following repository, open a terminal and `cd forgerock-openbanking-ui`:
+
+https://github.com/OpenBankingToolkit/openbanking-analytics
+https://github.com/OpenBankingToolkit/openbanking-aspsp
+https://github.com/OpenBankingToolkit/openbanking-directory
+https://github.com/OpenBankingToolkit/openbanking-common
+
+Once you are on `forgerock-openbanking-ui`, install the dependencies:
+
+```
+npm ci
+```
+
+then you will be able to call `./node_modules/.bin/openbanking-ui-cli` CLI.
+
+---
+
 ## Create a new customer
 
 ```
