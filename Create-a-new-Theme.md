@@ -13,7 +13,7 @@ Once you are on `forgerock-openbanking-ui`, install the dependencies:
 npm ci
 ```
 
-then you will be able to call `./node_modules/.bin/openbanking-ui-cli` CLI.
+then you will be able to call `./node_modules/.bin/openbanking-ui-cli` CLI. (you could also install it globally `npm i @forgerock/openbanking-ui-cli -g`)
 
 ---
 
