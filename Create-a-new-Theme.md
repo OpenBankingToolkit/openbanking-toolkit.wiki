@@ -6,6 +6,7 @@ https://github.com/OpenBankingToolkit/openbanking-analytics
 https://github.com/OpenBankingToolkit/openbanking-aspsp
 https://github.com/OpenBankingToolkit/openbanking-directory
 https://github.com/OpenBankingToolkit/openbanking-common
+https://github.com/OpenBankingToolkit/openbanking-tpp
 
 Once you are on `forgerock-openbanking-ui`, install the dependencies:
 
