@@ -1,2 +1,3 @@
-# Consumer Data Right Standards
+***
+ CDR Standards
 * [Home](.)
