@@ -1,3 +1,2 @@
-***
- CDR Standards
+CDR Standards
 * [Home](.)
