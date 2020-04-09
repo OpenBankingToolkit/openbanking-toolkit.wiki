@@ -1,5 +1,5 @@
 * UI
   * [Create a new Theme](Create-a-Theme)
-  * [UI:Docker images config parameters](UI:-Docker-images-config-parameters)
+  * [UI Docker images config parameters](UI-Docker-images-config-parameters)
 * CDR Standards
   * [Home](.)
