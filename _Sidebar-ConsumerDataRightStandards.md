@@ -6,5 +6,3 @@
   * [UI Docker images config parameters](UI-Docker-images-config-parameters)
 * CDR Standards
   * [Home](.)
-
-  git@github.com:OpenBankingToolkit/openbanking-toolkit.wiki.git
