@@ -45,3 +45,51 @@ http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-rele
 Now the release is prepare to be publish, the process create a tag on github releases.
 To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
 * When the the release is published that even (publish) run the github action release to push the artifact to the artifactory configured on the pom file.
+
+### Publish the release
+Now the release is prepare to be publish, the process create a tag using the artifact version on github releases.
+
+To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
+1. Go to releases
+![Snapshot Release-1](images/release-1.png)
+1. Select the tag to publish the release
+![release-2](images/release-2.png)
+1. Edit the tag
+![release-3](images/release-3.png)
+1. Publish the release
+    - Fill the form with the release information `Release title` (Release x.x.x) and `Release description content`
+    - Publish the release
+    ![release-4](images/release-4.png)
+1. Check the github action
+    - When we published the release a github action workflow has been triggered
+    - We can check this workflow on `actions`
+    ![release-5](images/release-5.png)
+    ![release-6](images/release-6.png)
+> The github action release will push the builded artifact to the repository configured on the pom file and the builded images to the registry.
+
+
+### Github UI Release result
+![Snapshot Release](images/Result.png)
+
+# Release Rollback
+When maven runs `release:prepare` creates some backup files:
+- `pom.xml.releaseBackup` in each module and in the parent.
+- `release.properties` in the parent.
+
+> These files are ignored in .gitignore file and only will exist on your local environment after run the `mvn release:prepare`.
+
+Thanks to these files it's possible to make a rollback.
+
+## Executing the Rollback
+1. Run the rollback
+```bash
+mvn release:rollback
+```
+After the execution:
+ - All changes made in pom files will have been restored.
+ - The tag created on local has been deleted.
+ - The tag created on github has been set like a draft.
+1. Delete the artifacts pushed into remote repository because if you run again the `release:prepare` you will get an error because doesn't have grant to overwrite the existing artifact on the repository.
+    - This happens only when the github actions has been executed and the artifacts have been pushed to the repository.
+1. Delete the release draft existing in github.
+> After the follow the previous steps you are ready to run again the `mvn -B release:clean release:prepare`
