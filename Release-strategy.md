@@ -51,6 +51,8 @@ To publish the releases from that tag created in the previous steps we need to e
 ### Publish the release
 Now the release is prepare to be publish, the process create a tag using the artifact version on github releases.
 
+:warning: The images are only a example!
+
 To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
 1. Go to releases
 ![Snapshot Release-1](images/release-1.png)
