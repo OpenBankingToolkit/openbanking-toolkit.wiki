@@ -54,18 +54,18 @@ Now the release is prepare to be publish, the process create a tag using the art
 :warning: The images are only a example!
 
 To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
-1. Navigate to your project
-1. Go to releases
+1. **Navigate to your project**
+1. **Go to releases**
 ![Snapshot Release-1](images/release-1.png)
-1. Select the tag to publish the release
+1. **Select the tag to publish the release**
 ![release-2](images/release-2.png)
-1. Edit the tag
+1. **Edit the tag**
 ![release-3](images/release-3.png)
-1. Publish the release
+1. **Publish the release**
     - Fill the form with the release information `Release title` (Release x.x.x) and `Release description content`
     - Publish the release
     ![release-4](images/release-4.png)
-1. Check the github action
+1. **Check the github action**
     - When we published the release a github action workflow has been triggered
     - We can check this workflow on `actions`
     ![release-5](images/release-5.png)
