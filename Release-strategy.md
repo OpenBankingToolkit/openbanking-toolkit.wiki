@@ -17,15 +17,17 @@
 Prepare the releases with default values or specific values
 http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html
 
-* Check that there are no uncommitted changes in the sources
-* Check that there are no SNAPSHOT dependencies
-* Change the version in the POMs from x-SNAPSHOT to a new version (you will be prompted for the versions to use)
-* Transform the SCM information in the POM to include the final destination of the tag
-* Run the project tests against the modified POMs to confirm everything is in working order
-* Commit the modified POMs
-* Tag the code in the SCM with a version name (this will be prompted for)
-* Bump the version in the POMs to a new value y-SNAPSHOT (these values will also be prompted for)
-* Commit the modified POMs
+The `release:prepare` process will run the below steps:
+
+* It will check that there are no uncommitted changes in the sources
+* It will check that there are no SNAPSHOT dependencies
+* It will change the version in the POMs from x-SNAPSHOT to a new version (you will be prompted for the versions to use)
+* It will transform the SCM information in the POM to include the final destination of the tag
+* It will run the project tests against the modified POMs to confirm everything is in working order
+* It will commit the modified POMs
+* It will tag the code in the SCM with a version name (this will be prompted for)
+* It will bump the version in the POMs to a new value y-SNAPSHOT (these values will also be prompted for)
+* It will commit the modified POMs
 
 1. Default values
     ```
