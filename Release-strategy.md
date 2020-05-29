@@ -54,6 +54,7 @@ Now the release is prepare to be publish, the process create a tag using the art
 :warning: The images are only a example!
 
 To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
+1. Navigate to your project
 1. Go to releases
 ![Snapshot Release-1](images/release-1.png)
 1. Select the tag to publish the release
