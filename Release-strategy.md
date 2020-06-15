@@ -44,16 +44,10 @@ The `release:prepare` process will run the below steps:
 > -Dtag: Tag name </br> -DreleaseVersion: The current release version </br> -DdevelopmentVersion: The next development version iteration
 
 ### Publish the release
-Now the release is prepare to be publish, the process create a tag on github releases.
-To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
-* When the the release is published that even (publish) run the github action release to push the artifact to the artifactory configured on the pom file.
+Now the release is prepared, the process created a tag within github releases using the artifact version. To publish the release for that tag, we first need to edit the tag.
 
-### Publish the release
-Now the release is prepare to be publish, the process create a tag using the artifact version on github releases.
+:warning: The images are only an example!
 
-:warning: The images are only a example!
-
-To publish the releases from that tag created in the previous steps we need to edit the created tag and publish the release.
 1. **Navigate to your project**
 1. **Go to releases**
 ![Snapshot Release-1](images/release-1.png)
@@ -72,9 +66,11 @@ To publish the releases from that tag created in the previous steps we need to e
     ![release-6](images/release-6.png)
 > The github action release will push the builded artifact to the repository configured on the pom file and the builded images to the registry.
 
-
 ### Github UI Release result
 ![Snapshot Release](images/Result.png)
+
+## Merge release branch to master
+If the release was published successfully, we then need to merge the release branch to master, so that the pom on master is incremented to the next snapshot version.
 
 # Release Rollback
 When maven runs `release:prepare` creates some backup files:
