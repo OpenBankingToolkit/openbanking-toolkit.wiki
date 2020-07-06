@@ -40,7 +40,14 @@ The `release:prepare` process will run the below steps:
     -DreleaseVersion=1.2 \
     -DdevelopmentVersion=2.0-SNAPSHOT
     ```
-
+1. Skip test
+    ```bash
+    mvn -B release:clean release:prepare -Darguments="-DskipTests -DskipITs -DdockerCompose.skip -Ddockerfile.skip"
+    ```
+1. Run dry
+    ```bash
+    mvn -B -DdryRun=true release:clean release:prepare -Darguments="-DskipTests -DskipITs -DdockerCompose.skip -Ddockerfile.skip"
+    ```
 > -Dtag: Tag name </br> -DreleaseVersion: The current release version </br> -DdevelopmentVersion: The next development version iteration
 
 ### Publish the release
