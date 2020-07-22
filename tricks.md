@@ -26,3 +26,8 @@ To acces a service in a cluster
 ```bash
 docker stop $(docker ps -a -q) && docker rm -f $(docker ps -a -q) && docker rmi -f $(docker images -q)
 ```
+
+## Dangling images
+```bash
+docker images -f "dangling=true" -q
+```
