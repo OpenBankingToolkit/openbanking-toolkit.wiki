@@ -1,4 +1,9 @@
 # Tricks
+## Docker desktop resources (MACOs)
+- CPUs: 6
+- Memory: 8.00 GB
+- Swap: 1.5 GB
+- Disk image size: 59.6 GB
 ## Docker cluster access
 To acces a service in a cluster
 ### Connect to pod service
