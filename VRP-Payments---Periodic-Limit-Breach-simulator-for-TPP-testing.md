@@ -3,7 +3,7 @@ VRP payments support Periodic Limits whereby a configurable maximum amount of mo
 
 For testing purposes, TPPs would like to be able to exercise the Periodic Limit breach scenario. As the sandbox does not implement real bank logic, then a simulator is provided to achieve this.
 
-This functionality is available in OBRI version: **TBC** and open-banking api v3.1.8+
+This functionality is available in OBRI version: **4.7.0**+ and open-banking api **v3.1.8**+
 
 See the following issue for a full description: https://github.com/OpenBankingToolkit/openbanking-toolkit/issues/50
 
