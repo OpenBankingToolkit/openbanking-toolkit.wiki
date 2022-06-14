@@ -18,8 +18,3 @@ The header value must match one of the ControlParameters.PeriodicLimits objects 
 1. Complete the VRP Consent flow as normal, specifying one or more Periodic Limits in the Control Parameters
 2. Submit the payment to `domestic-vrps` endpoint suppling the `x-vrp-limit-breach-response-simulation` header with a value which matches a PeriodicLimit in the Consent
 3. Process the Error response from the API, a HTTP 400 will be returned with a json body containing the error code `UK.OBIE.Rules.FailsControlParameters` and a message
-
-
-
-
-
