@@ -8,5 +8,16 @@ This functionality is available in OBRI version: **TBC**
 See the following issue for a full description: https://github.com/OpenBankingToolkit/openbanking-toolkit/issues/50
 
 # How to simulate a Periodic Limit breach
-**TBC**
+
+A custom HTTP header: `x-vrp-limit-breach-response-simulation` has been added to the `POST /domestic-vrps` API endpoint. If this header is supplied, then the simulator functionality will be invoked, **this header should only be supplied when testing**.
+
+The header supports string values with the following pattern: "$ControlParameters.PeriodicLimits.PeriodType-$ControlParameters.PeriodicLimits.PeriodAlignment", examples: "Month-Calendar", "Year-Consent"
+
+1. Complete the VRP Consent flow as normal, specifying one or more Periodic Limits in the Control Parameters
+2. Submit the payment to `domestic-vrps` endpoint suppling the `x-vrp-limit-breach-response-simulation` header with a value which matches a PeriodicLimit in the Consent
+3. Process the Error response from the API, a HTTP 400 will be returned with a json body containing the error code `UK.OBIE.Rules.FailsControlParameters` and a message
+
+
+
+
 
