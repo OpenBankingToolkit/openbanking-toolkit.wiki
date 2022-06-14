@@ -1,7 +1,7 @@
 * [Home](.)
 * [Tricks](tricks)
 * Features
-  * [VRP Payments Periodic Limit Breach simulator for TPP testing](VRP Payments Periodic Limit Breach simulator for TPP testing)
+  * [VRP Payments Periodic Limit Breach simulator for TPP testing](VRP-Payments---Periodic-Limit-Breach-simulator-for-TPP-testing)
 * Release Strategy
   * CDR
     * [Release process](Release-strategy)
