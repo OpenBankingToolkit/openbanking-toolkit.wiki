@@ -1,5 +1,6 @@
 * [Home](.)
 * [Tricks](tricks)
+* [Features](Features)
 * Release Strategy
   * CDR
     * [Release process](Release-strategy)
